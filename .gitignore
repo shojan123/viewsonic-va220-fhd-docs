@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.pdb
+*.log
+*.json
+*.bak
+__pycache__/
+*.pyc
+.vs/
+bin/
+obj/
