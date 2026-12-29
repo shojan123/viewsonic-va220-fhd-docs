@@ -1,5 +1,8 @@
 # ViewSonic VA220-H / VA220-FHD (`VSCE840`) — Technical Documentation & Tools
 
+ts lowkey broke my monitor i went back to 100hz this monitor sucks
+
+
 Hardware-verified technical reference, DDC/CI VCP register map, EDID/timing limits, `1ms Mode <MPRT>` behavior analysis, and Windows C#/Python software tools for the **ViewSonic VA220-H** (EDID model `VA220-FHD`, PnP ID `VSCE840`, Model No. `VS19970`, Realtek `RTK` scaler firmware `v2.02`).
 
 > **Scope & Accuracy Note:** Everything in this repository is derived from live hardware probing over HDMI I²C (full `0x00–0xFF` DDC/CI scan, live EDID/CEA-861 inspection, and empirical NVAPI timing/scaler sweeps), cross-referenced against the official ViewSonic VA220-H User Guide and documented ViewSonic Realtek (`RTK`) MCCS/VCP conventions. No raw SPI flash dump or proprietary ViewSonic binary is redistributed here.
